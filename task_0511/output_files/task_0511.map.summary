@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Thu Nov 26 15:17:53 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : task_0511
+Top-level Entity Name : hex_num
+Family : Cyclone IV E
+Total logic elements : 40
+    Total combinational functions : 39
+    Dedicated logic registers : 24
+Total registers : 24
+Total pins : 13
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

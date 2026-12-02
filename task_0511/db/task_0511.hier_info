@@ -1,0 +1,39 @@
+|hex_num
+clk => num[0].CLK
+clk => num[1].CLK
+clk => num[2].CLK
+clk => num[3].CLK
+clk => boot_cnt[0].CLK
+clk => boot_cnt[1].CLK
+clk => boot_cnt[2].CLK
+clk => boot_cnt[3].CLK
+clk => boot_cnt[4].CLK
+clk => boot_cnt[5].CLK
+clk => boot_cnt[6].CLK
+clk => boot_cnt[7].CLK
+clk => boot_cnt[8].CLK
+clk => boot_cnt[9].CLK
+clk => boot_cnt[10].CLK
+clk => boot_cnt[11].CLK
+clk => boot_cnt[12].CLK
+clk => boot_cnt[13].CLK
+clk => boot_cnt[14].CLK
+clk => boot_cnt[15].CLK
+clk => boot_cnt[16].CLK
+clk => boot_cnt[17].CLK
+clk => butt_2r.CLK
+clk => butt_r.CLK
+button => butt_r.DATAIN
+seven_seg[0] <= seven_seg.DB_MAX_OUTPUT_PORT_TYPE
+seven_seg[1] <= seven_seg.DB_MAX_OUTPUT_PORT_TYPE
+seven_seg[2] <= seven_seg.DB_MAX_OUTPUT_PORT_TYPE
+seven_seg[3] <= seven_seg.DB_MAX_OUTPUT_PORT_TYPE
+seven_seg[4] <= seven_seg.DB_MAX_OUTPUT_PORT_TYPE
+seven_seg[5] <= seven_seg.DB_MAX_OUTPUT_PORT_TYPE
+seven_seg[6] <= seven_seg.DB_MAX_OUTPUT_PORT_TYPE
+digit1 <= <GND>
+digit2 <= <VCC>
+digit3 <= <VCC>
+digit4 <= <VCC>
+
+
