@@ -1,4 +1,4 @@
-module Task1_Counter (
+module but_count (
     input clk,          
     input KEY0,           // reset
     input KEY1,           // inc
@@ -6,31 +6,36 @@ module Task1_Counter (
     output [6:0] HEX0     // 7-seg display
 );
 
+    wire reset_sig;
     wire inc_sig;
     wire dec_sig;
-    reg [3:0] counter;
+    reg [3:0] counter = 4'd0;
+    reg key0_r = 1'b1, key0_2r = 1'b1;
+    reg key1_r = 1'b1, key1_2r = 1'b1;
+    reg key2_r = 1'b1, key2_2r = 1'b1;
 
-    Button_Debouncer deb_inc (
-        .clk(clk),
-        .btn_in(KEY1),
-        .btn_out(inc_sig)
-    );
+    always @(posedge clk) begin
+        key0_r  <= KEY0;
+        key0_2r <= key0_r;
 
-    Button_Debouncer deb_dec (
-        .clk(clk),
-        .btn_in(KEY2),
-        .btn_out(dec_sig)
-    );
+        key1_r  <= KEY1;
+        key1_2r <= key1_r;
 
-    // counter logic
-    always @(posedge clk or negedge KEY0) begin
-        if (!KEY0) begin
-            counter <= 4'd0;       // Сброс в 0
-        end else begin
-            if (inc_sig) 
-                counter <= counter + 1'b1;
-            else if (dec_sig) 
-                counter <= counter - 1'b1;
+        key2_r  <= KEY2;
+        key2_2r <= key2_r;
+    end
+
+    // assign reset_sig = key0_2r & ~key0_r;
+    assign inc_sig   = key1_2r & ~key1_r;
+    assign dec_sig   = key2_2r & ~key2_r;
+
+    always @(posedge clk) begin
+        if (!key0_2r) begin
+            counter <= 4'd0;
+        end else if (inc_sig) begin
+            counter <= counter + 4'd1;
+        end else if (dec_sig) begin
+            counter <= counter - 4'd1;
         end
     end
 
