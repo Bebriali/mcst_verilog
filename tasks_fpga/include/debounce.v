@@ -21,4 +21,4 @@ module Button_Debouncer (
         // generating a single pulse when button is pressed
         btn_out <= btn_state & ~btn_prev; 
     end
-endmodules
+endmodule
