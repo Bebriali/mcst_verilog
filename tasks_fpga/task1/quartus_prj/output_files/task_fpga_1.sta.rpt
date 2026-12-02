@@ -1,0 +1,1215 @@
+Timing Analyzer report for task_fpga_1
+Thu Nov  5 13:53:09 2026
+Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow 1200mV 85C Model Fmax Summary
+  6. Timing Closure Recommendations
+  7. Slow 1200mV 85C Model Setup Summary
+  8. Slow 1200mV 85C Model Hold Summary
+  9. Slow 1200mV 85C Model Recovery Summary
+ 10. Slow 1200mV 85C Model Removal Summary
+ 11. Slow 1200mV 85C Model Minimum Pulse Width Summary
+ 12. Slow 1200mV 85C Model Setup: 'clk'
+ 13. Slow 1200mV 85C Model Hold: 'clk'
+ 14. Slow 1200mV 85C Model Metastability Summary
+ 15. Slow 1200mV 0C Model Fmax Summary
+ 16. Slow 1200mV 0C Model Setup Summary
+ 17. Slow 1200mV 0C Model Hold Summary
+ 18. Slow 1200mV 0C Model Recovery Summary
+ 19. Slow 1200mV 0C Model Removal Summary
+ 20. Slow 1200mV 0C Model Minimum Pulse Width Summary
+ 21. Slow 1200mV 0C Model Setup: 'clk'
+ 22. Slow 1200mV 0C Model Hold: 'clk'
+ 23. Slow 1200mV 0C Model Metastability Summary
+ 24. Fast 1200mV 0C Model Setup Summary
+ 25. Fast 1200mV 0C Model Hold Summary
+ 26. Fast 1200mV 0C Model Recovery Summary
+ 27. Fast 1200mV 0C Model Removal Summary
+ 28. Fast 1200mV 0C Model Minimum Pulse Width Summary
+ 29. Fast 1200mV 0C Model Setup: 'clk'
+ 30. Fast 1200mV 0C Model Hold: 'clk'
+ 31. Fast 1200mV 0C Model Metastability Summary
+ 32. Multicorner Timing Analysis Summary
+ 33. Board Trace Model Assignments
+ 34. Input Transition Times
+ 35. Signal Integrity Metrics (Slow 1200mv 0c Model)
+ 36. Signal Integrity Metrics (Slow 1200mv 85c Model)
+ 37. Signal Integrity Metrics (Fast 1200mv 0c Model)
+ 38. Setup Transfers
+ 39. Hold Transfers
+ 40. Report TCCS
+ 41. Report RSKM
+ 42. Unconstrained Paths Summary
+ 43. Clock Status Summary
+ 44. Unconstrained Input Ports
+ 45. Unconstrained Output Ports
+ 46. Unconstrained Input Ports
+ 47. Unconstrained Output Ports
+ 48. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2020  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++-----------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                     ;
++-----------------------+-----------------------------------------------------+
+; Quartus Prime Version ; Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
+; Timing Analyzer       ; Legacy Timing Analyzer                              ;
+; Revision Name         ; task_fpga_1                                         ;
+; Device Family         ; Cyclone IV E                                        ;
+; Device Name           ; EP4CE115F29C7                                       ;
+; Timing Models         ; Final                                               ;
+; Delay Model           ; Combined                                            ;
+; Rise/Fall Delays      ; Enabled                                             ;
++-----------------------+-----------------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 8           ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.01        ;
+; Maximum used               ; 4           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.4%      ;
+;     Processors 3-4         ;   0.4%      ;
++----------------------------+-------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                          ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; clk        ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { clk } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Fmax Summary                                                                        ;
++------------+-----------------+------------+---------------------------------------------------------------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note                                                          ;
++------------+-----------------+------------+---------------------------------------------------------------+
+; 255.04 MHz ; 250.0 MHz       ; clk        ; limit due to minimum period restriction (max I/O toggle rate) ;
++------------+-----------------+------------+---------------------------------------------------------------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
+----------------------------------
+; Timing Closure Recommendations ;
+----------------------------------
+HTML report is unavailable in plain text report export.
+
+
++-------------------------------------+
+; Slow 1200mV 85C Model Setup Summary ;
++-------+--------+--------------------+
+; Clock ; Slack  ; End Point TNS      ;
++-------+--------+--------------------+
+; clk   ; -2.921 ; -91.611            ;
++-------+--------+--------------------+
+
+
++------------------------------------+
+; Slow 1200mV 85C Model Hold Summary ;
++-------+-------+--------------------+
+; Clock ; Slack ; End Point TNS      ;
++-------+-------+--------------------+
+; clk   ; 0.384 ; 0.000              ;
++-------+-------+--------------------+
+
+
+------------------------------------------
+; Slow 1200mV 85C Model Recovery Summary ;
+------------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Slow 1200mV 85C Model Removal Summary ;
+-----------------------------------------
+No paths to report.
+
+
++---------------------------------------------------+
+; Slow 1200mV 85C Model Minimum Pulse Width Summary ;
++-------+--------+----------------------------------+
+; Clock ; Slack  ; End Point TNS                    ;
++-------+--------+----------------------------------+
+; clk   ; -3.000 ; -56.970                          ;
++-------+--------+----------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Setup: 'clk'                                                                                                                     ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; -2.921 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.378      ;
+; -2.920 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.377      ;
+; -2.920 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.377      ;
+; -2.915 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.372      ;
+; -2.888 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.345      ;
+; -2.887 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.344      ;
+; -2.887 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.344      ;
+; -2.882 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.339      ;
+; -2.827 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.745      ;
+; -2.826 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.744      ;
+; -2.826 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.744      ;
+; -2.821 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.739      ;
+; -2.817 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.735      ;
+; -2.816 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.734      ;
+; -2.816 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.734      ;
+; -2.811 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.729      ;
+; -2.803 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.260      ;
+; -2.798 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.255      ;
+; -2.795 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.252      ;
+; -2.770 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.227      ;
+; -2.765 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.222      ;
+; -2.762 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.541     ; 3.219      ;
+; -2.740 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.658      ;
+; -2.739 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.657      ;
+; -2.739 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.657      ;
+; -2.734 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.652      ;
+; -2.720 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.638      ;
+; -2.719 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.637      ;
+; -2.719 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.637      ;
+; -2.714 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.632      ;
+; -2.713 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.631      ;
+; -2.712 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.630      ;
+; -2.712 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.630      ;
+; -2.709 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.627      ;
+; -2.707 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.625      ;
+; -2.704 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.622      ;
+; -2.701 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.619      ;
+; -2.699 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.617      ;
+; -2.694 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.612      ;
+; -2.691 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.609      ;
+; -2.656 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.575      ;
+; -2.656 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.575      ;
+; -2.655 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.574      ;
+; -2.651 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.570      ;
+; -2.649 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.568      ;
+; -2.648 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.567      ;
+; -2.648 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.567      ;
+; -2.647 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.566      ;
+; -2.643 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.562      ;
+; -2.641 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.560      ;
+; -2.623 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.541      ;
+; -2.622 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.540      ;
+; -2.622 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.540      ;
+; -2.622 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.540      ;
+; -2.617 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.535      ;
+; -2.617 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.535      ;
+; -2.614 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.532      ;
+; -2.602 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.520      ;
+; -2.597 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.515      ;
+; -2.595 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.513      ;
+; -2.594 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.512      ;
+; -2.590 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.508      ;
+; -2.587 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.505      ;
+; -2.584 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.503      ;
+; -2.578 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 1.000        ; -0.543     ; 3.033      ;
+; -2.576 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.495      ;
+; -2.553 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.471      ;
+; -2.552 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.470      ;
+; -2.552 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.470      ;
+; -2.548 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.467      ;
+; -2.548 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.467      ;
+; -2.547 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.465      ;
+; -2.547 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.466      ;
+; -2.543 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.462      ;
+; -2.541 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.460      ;
+; -2.516 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.435      ;
+; -2.516 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.435      ;
+; -2.515 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.434      ;
+; -2.511 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.430      ;
+; -2.509 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.428      ;
+; -2.505 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.423      ;
+; -2.500 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.418      ;
+; -2.497 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.415      ;
+; -2.476 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 1.000        ; -0.098     ; 3.376      ;
+; -2.476 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.395      ;
+; -2.470 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 1.000        ; -0.098     ; 3.370      ;
+; -2.464 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.078     ; 3.384      ;
+; -2.463 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.078     ; 3.383      ;
+; -2.463 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.078     ; 3.383      ;
+; -2.459 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 1.000        ; -0.082     ; 3.375      ;
+; -2.458 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.078     ; 3.378      ;
+; -2.457 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 1.000        ; -0.080     ; 3.375      ;
+; -2.444 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.079     ; 3.363      ;
+; -2.443 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 1.000        ; -0.098     ; 3.343      ;
+; -2.437 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 1.000        ; -0.098     ; 3.337      ;
+; -2.435 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.353      ;
+; -2.430 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.348      ;
+; -2.428 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 1.000        ; -0.082     ; 3.344      ;
+; -2.427 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.080     ; 3.345      ;
+; -2.421 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 1.000        ; -0.080     ; 3.339      ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Hold: 'clk'                                                                                                                     ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.384 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.099      ; 0.669      ;
+; 0.384 ; Button_Debouncer:deb_dec|count[11] ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.099      ; 0.669      ;
+; 0.385 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.098      ; 0.669      ;
+; 0.385 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.098      ; 0.669      ;
+; 0.403 ; counter[0]                         ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[9]  ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|count[12] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.403 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|count[13] ; clk          ; clk         ; 0.000        ; 0.080      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_state ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[5]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[4]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[7]  ; Button_Debouncer:deb_inc|count[7]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[8]  ; Button_Debouncer:deb_inc|count[8]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[9]  ; Button_Debouncer:deb_inc|count[9]  ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[10] ; Button_Debouncer:deb_inc|count[10] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[11] ; Button_Debouncer:deb_inc|count[11] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[12] ; Button_Debouncer:deb_inc|count[12] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.404 ; Button_Debouncer:deb_inc|count[13] ; Button_Debouncer:deb_inc|count[13] ; clk          ; clk         ; 0.000        ; 0.079      ; 0.669      ;
+; 0.473 ; counter[3]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 0.739      ;
+; 0.666 ; Button_Debouncer:deb_inc|btn_prev  ; Button_Debouncer:deb_inc|btn_out   ; clk          ; clk         ; 0.000        ; 0.080      ; 0.932      ;
+; 0.686 ; Button_Debouncer:deb_inc|btn_out   ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 0.952      ;
+; 0.687 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.541      ; 1.414      ;
+; 0.688 ; Button_Debouncer:deb_inc|btn_out   ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 0.954      ;
+; 0.689 ; counter[2]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 0.955      ;
+; 0.693 ; counter[1]                         ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 0.959      ;
+; 0.745 ; Button_Debouncer:deb_inc|btn_out   ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 1.011      ;
+; 0.812 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_prev  ; clk          ; clk         ; 0.000        ; 0.100      ; 1.098      ;
+; 0.822 ; Button_Debouncer:deb_dec|btn_out   ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.084      ; 1.092      ;
+; 0.825 ; Button_Debouncer:deb_inc|btn_out   ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 1.091      ;
+; 0.909 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|btn_state ; clk          ; clk         ; 0.000        ; 0.080      ; 1.175      ;
+; 0.949 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.542      ; 1.677      ;
+; 0.952 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.542      ; 1.680      ;
+; 0.953 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.542      ; 1.681      ;
+; 0.990 ; Button_Debouncer:deb_dec|btn_prev  ; Button_Debouncer:deb_dec|btn_out   ; clk          ; clk         ; 0.000        ; -0.363     ; 0.813      ;
+; 1.010 ; counter[1]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 1.276      ;
+; 1.016 ; counter[2]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 1.282      ;
+; 1.020 ; counter[0]                         ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 1.286      ;
+; 1.025 ; counter[0]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 1.291      ;
+; 1.077 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.542      ; 1.805      ;
+; 1.088 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.353      ;
+; 1.127 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[14] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.392      ;
+; 1.131 ; counter[1]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 1.397      ;
+; 1.136 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.401      ;
+; 1.146 ; counter[0]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.080      ; 1.412      ;
+; 1.165 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.542      ; 1.893      ;
+; 1.179 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[14] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.444      ;
+; 1.182 ; Button_Debouncer:deb_dec|count[11] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.099      ; 1.467      ;
+; 1.204 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.541      ; 1.931      ;
+; 1.219 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.541      ; 1.946      ;
+; 1.238 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.543      ; 1.967      ;
+; 1.273 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_out   ; clk          ; clk         ; 0.000        ; -0.361     ; 1.098      ;
+; 1.274 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.541      ; 2.001      ;
+; 1.277 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.080      ; 1.543      ;
+; 1.307 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.541      ; 2.034      ;
+; 1.307 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.542      ; 2.035      ;
+; 1.324 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.540      ; 2.050      ;
+; 1.328 ; Button_Debouncer:deb_inc|count[14] ; Button_Debouncer:deb_inc|count[14] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.593      ;
+; 1.341 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.542      ; 2.069      ;
+; 1.343 ; Button_Debouncer:deb_inc|count[7]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.608      ;
+; 1.371 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|count[14] ; clk          ; clk         ; 0.000        ; 0.080      ; 1.637      ;
+; 1.374 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.541      ; 2.101      ;
+; 1.376 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.541      ; 2.103      ;
+; 1.377 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.540      ; 2.103      ;
+; 1.384 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.540      ; 2.110      ;
+; 1.395 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.541      ; 2.122      ;
+; 1.410 ; Button_Debouncer:deb_inc|count[11] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.675      ;
+; 1.410 ; Button_Debouncer:deb_inc|count[8]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.675      ;
+; 1.411 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.080      ; 1.677      ;
+; 1.414 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.080      ; 1.680      ;
+; 1.415 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.080      ; 1.681      ;
+; 1.426 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.540      ; 2.152      ;
+; 1.427 ; Button_Debouncer:deb_inc|count[13] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.692      ;
+; 1.454 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.541      ; 2.181      ;
+; 1.455 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_prev  ; clk          ; clk         ; 0.000        ; 0.112      ; 1.753      ;
+; 1.455 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_out   ; clk          ; clk         ; 0.000        ; 0.112      ; 1.753      ;
+; 1.459 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.541      ; 2.186      ;
+; 1.465 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.540      ; 2.191      ;
+; 1.467 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.540      ; 2.193      ;
+; 1.468 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[7]  ; clk          ; clk         ; 0.000        ; 0.079      ; 1.733      ;
+; 1.468 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[10] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.733      ;
+; 1.474 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.541      ; 2.201      ;
+; 1.477 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.540      ; 2.203      ;
+; 1.527 ; Button_Debouncer:deb_inc|count[14] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.792      ;
+; 1.529 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.540      ; 2.255      ;
+; 1.534 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.540      ; 2.260      ;
+; 1.535 ; Button_Debouncer:deb_inc|count[9]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.079      ; 1.800      ;
+; 1.539 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.080      ; 1.805      ;
+; 1.562 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.542      ; 2.290      ;
+; 1.562 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.540      ; 2.288      ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
+-----------------------------------------------
+; Slow 1200mV 85C Model Metastability Summary ;
+-----------------------------------------------
+No synchronizer chains to report.
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Fmax Summary                                                                         ;
++------------+-----------------+------------+---------------------------------------------------------------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note                                                          ;
++------------+-----------------+------------+---------------------------------------------------------------+
+; 280.27 MHz ; 250.0 MHz       ; clk        ; limit due to minimum period restriction (max I/O toggle rate) ;
++------------+-----------------+------------+---------------------------------------------------------------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++------------------------------------+
+; Slow 1200mV 0C Model Setup Summary ;
++-------+--------+-------------------+
+; Clock ; Slack  ; End Point TNS     ;
++-------+--------+-------------------+
+; clk   ; -2.568 ; -79.461           ;
++-------+--------+-------------------+
+
+
++-----------------------------------+
+; Slow 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; clk   ; 0.337 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Slow 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Slow 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Slow 1200mV 0C Model Minimum Pulse Width Summary ;
++-------+--------+---------------------------------+
+; Clock ; Slack  ; End Point TNS                   ;
++-------+--------+---------------------------------+
+; clk   ; -3.000 ; -56.970                         ;
++-------+--------+---------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Setup: 'clk'                                                                                                                      ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; -2.568 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.498     ; 3.069      ;
+; -2.568 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.498     ; 3.069      ;
+; -2.567 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.498     ; 3.068      ;
+; -2.562 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.498     ; 3.063      ;
+; -2.535 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.498     ; 3.036      ;
+; -2.535 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.498     ; 3.036      ;
+; -2.534 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.498     ; 3.035      ;
+; -2.529 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.498     ; 3.030      ;
+; -2.480 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.498     ; 2.981      ;
+; -2.474 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.498     ; 2.975      ;
+; -2.471 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.498     ; 2.972      ;
+; -2.465 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.392      ;
+; -2.465 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.392      ;
+; -2.464 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.391      ;
+; -2.459 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.386      ;
+; -2.454 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.381      ;
+; -2.454 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.381      ;
+; -2.453 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.380      ;
+; -2.449 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.498     ; 2.950      ;
+; -2.448 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.375      ;
+; -2.443 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.498     ; 2.944      ;
+; -2.440 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.498     ; 2.941      ;
+; -2.390 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.317      ;
+; -2.390 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.317      ;
+; -2.389 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.316      ;
+; -2.384 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.311      ;
+; -2.372 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.299      ;
+; -2.372 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.299      ;
+; -2.371 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.298      ;
+; -2.369 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.296      ;
+; -2.368 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.295      ;
+; -2.368 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.295      ;
+; -2.367 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.294      ;
+; -2.366 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.293      ;
+; -2.364 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.291      ;
+; -2.362 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.289      ;
+; -2.361 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.288      ;
+; -2.358 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.285      ;
+; -2.353 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.280      ;
+; -2.350 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.277      ;
+; -2.316 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.245      ;
+; -2.315 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.244      ;
+; -2.315 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.244      ;
+; -2.310 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.239      ;
+; -2.308 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.237      ;
+; -2.308 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.237      ;
+; -2.307 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.236      ;
+; -2.307 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.236      ;
+; -2.302 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.231      ;
+; -2.300 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.229      ;
+; -2.294 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.221      ;
+; -2.290 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.217      ;
+; -2.290 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.217      ;
+; -2.289 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.216      ;
+; -2.289 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.216      ;
+; -2.286 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.213      ;
+; -2.284 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.211      ;
+; -2.276 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.203      ;
+; -2.272 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.199      ;
+; -2.271 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.198      ;
+; -2.268 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 1.000        ; -0.499     ; 2.768      ;
+; -2.268 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.195      ;
+; -2.267 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.194      ;
+; -2.264 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.191      ;
+; -2.245 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.174      ;
+; -2.237 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.166      ;
+; -2.226 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.155      ;
+; -2.225 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.154      ;
+; -2.225 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.154      ;
+; -2.222 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.149      ;
+; -2.222 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.149      ;
+; -2.221 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.148      ;
+; -2.220 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.149      ;
+; -2.218 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.147      ;
+; -2.216 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.143      ;
+; -2.194 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.121      ;
+; -2.189 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.116      ;
+; -2.189 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.118      ;
+; -2.188 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.117      ;
+; -2.188 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.117      ;
+; -2.186 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.113      ;
+; -2.183 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.112      ;
+; -2.181 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.110      ;
+; -2.157 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 1.000        ; -0.089     ; 3.067      ;
+; -2.155 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.084      ;
+; -2.151 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 1.000        ; -0.089     ; 3.061      ;
+; -2.142 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.071      ;
+; -2.142 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.071      ;
+; -2.141 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.070      ;
+; -2.136 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.065      ;
+; -2.126 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.053      ;
+; -2.124 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 1.000        ; -0.089     ; 3.034      ;
+; -2.121 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.048      ;
+; -2.121 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 1.000        ; -0.073     ; 3.047      ;
+; -2.118 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.072     ; 3.045      ;
+; -2.118 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.070     ; 3.047      ;
+; -2.118 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 1.000        ; -0.089     ; 3.028      ;
+; -2.115 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 1.000        ; -0.072     ; 3.042      ;
+; -2.100 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[0]  ; clk          ; clk         ; 1.000        ; -0.498     ; 2.601      ;
+; -2.100 ; Button_Debouncer:deb_inc|count[15] ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.069     ; 3.030      ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Hold: 'clk'                                                                                                                      ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.337 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.089      ; 0.597      ;
+; 0.337 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.089      ; 0.597      ;
+; 0.337 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.089      ; 0.597      ;
+; 0.337 ; Button_Debouncer:deb_dec|count[11] ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.089      ; 0.597      ;
+; 0.354 ; counter[0]                         ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 0.000        ; 0.072      ; 0.597      ;
+; 0.354 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 0.000        ; 0.072      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[9]  ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|count[12] ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|count[13] ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_inc|count[7]  ; Button_Debouncer:deb_inc|count[7]  ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_inc|count[8]  ; Button_Debouncer:deb_inc|count[8]  ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_inc|count[9]  ; Button_Debouncer:deb_inc|count[9]  ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_inc|count[10] ; Button_Debouncer:deb_inc|count[10] ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_inc|count[11] ; Button_Debouncer:deb_inc|count[11] ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_inc|count[12] ; Button_Debouncer:deb_inc|count[12] ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.355 ; Button_Debouncer:deb_inc|count[13] ; Button_Debouncer:deb_inc|count[13] ; clk          ; clk         ; 0.000        ; 0.071      ; 0.597      ;
+; 0.356 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_state ; clk          ; clk         ; 0.000        ; 0.070      ; 0.597      ;
+; 0.356 ; Button_Debouncer:deb_inc|count[5]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 0.000        ; 0.070      ; 0.597      ;
+; 0.356 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 0.000        ; 0.070      ; 0.597      ;
+; 0.356 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 0.000        ; 0.070      ; 0.597      ;
+; 0.356 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 0.000        ; 0.070      ; 0.597      ;
+; 0.356 ; Button_Debouncer:deb_inc|count[4]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 0.000        ; 0.070      ; 0.597      ;
+; 0.356 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 0.000        ; 0.070      ; 0.597      ;
+; 0.434 ; counter[3]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 0.677      ;
+; 0.608 ; Button_Debouncer:deb_inc|btn_prev  ; Button_Debouncer:deb_inc|btn_out   ; clk          ; clk         ; 0.000        ; 0.072      ; 0.851      ;
+; 0.620 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.496      ; 1.287      ;
+; 0.626 ; Button_Debouncer:deb_inc|btn_out   ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 0.869      ;
+; 0.627 ; counter[2]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 0.870      ;
+; 0.627 ; Button_Debouncer:deb_inc|btn_out   ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 0.870      ;
+; 0.632 ; counter[1]                         ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 0.875      ;
+; 0.679 ; Button_Debouncer:deb_inc|btn_out   ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 0.922      ;
+; 0.726 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_prev  ; clk          ; clk         ; 0.000        ; 0.091      ; 0.988      ;
+; 0.742 ; Button_Debouncer:deb_dec|btn_out   ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.076      ; 0.989      ;
+; 0.765 ; Button_Debouncer:deb_inc|btn_out   ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 1.008      ;
+; 0.838 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|btn_state ; clk          ; clk         ; 0.000        ; 0.071      ; 1.080      ;
+; 0.872 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.497      ; 1.540      ;
+; 0.875 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.497      ; 1.543      ;
+; 0.877 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.497      ; 1.545      ;
+; 0.904 ; Button_Debouncer:deb_dec|btn_prev  ; Button_Debouncer:deb_dec|btn_out   ; clk          ; clk         ; 0.000        ; -0.337     ; 0.738      ;
+; 0.915 ; counter[2]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 1.158      ;
+; 0.919 ; counter[1]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 1.162      ;
+; 0.919 ; counter[0]                         ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 1.162      ;
+; 0.930 ; counter[0]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 1.173      ;
+; 0.990 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.497      ; 1.658      ;
+; 0.999 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.070      ; 1.240      ;
+; 1.018 ; counter[1]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 1.261      ;
+; 1.029 ; counter[0]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.072      ; 1.272      ;
+; 1.030 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.070      ; 1.271      ;
+; 1.051 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[14] ; clk          ; clk         ; 0.000        ; 0.070      ; 1.292      ;
+; 1.067 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.497      ; 1.735      ;
+; 1.068 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[14] ; clk          ; clk         ; 0.000        ; 0.070      ; 1.309      ;
+; 1.084 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.498      ; 1.753      ;
+; 1.093 ; Button_Debouncer:deb_dec|count[11] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.089      ; 1.353      ;
+; 1.094 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.498      ; 1.763      ;
+; 1.117 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.499      ; 1.787      ;
+; 1.149 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.498      ; 1.818      ;
+; 1.153 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_out   ; clk          ; clk         ; 0.000        ; -0.335     ; 0.989      ;
+; 1.154 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.498      ; 1.823      ;
+; 1.159 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.401      ;
+; 1.162 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.496      ; 1.829      ;
+; 1.175 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.497      ; 1.843      ;
+; 1.197 ; Button_Debouncer:deb_inc|count[14] ; Button_Debouncer:deb_inc|count[14] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.439      ;
+; 1.221 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.496      ; 1.888      ;
+; 1.227 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.496      ; 1.894      ;
+; 1.230 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|count[14] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.472      ;
+; 1.235 ; Button_Debouncer:deb_inc|count[7]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.477      ;
+; 1.236 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.498      ; 1.905      ;
+; 1.238 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.498      ; 1.907      ;
+; 1.253 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.498      ; 1.922      ;
+; 1.268 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.496      ; 1.935      ;
+; 1.293 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.496      ; 1.960      ;
+; 1.296 ; Button_Debouncer:deb_inc|count[11] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.538      ;
+; 1.297 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.539      ;
+; 1.297 ; Button_Debouncer:deb_inc|count[8]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.539      ;
+; 1.300 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_prev  ; clk          ; clk         ; 0.000        ; 0.104      ; 1.575      ;
+; 1.300 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.498      ; 1.969      ;
+; 1.300 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.496      ; 1.967      ;
+; 1.300 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.542      ;
+; 1.301 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_out   ; clk          ; clk         ; 0.000        ; 0.104      ; 1.576      ;
+; 1.302 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.544      ;
+; 1.305 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.496      ; 1.972      ;
+; 1.308 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.498      ; 1.977      ;
+; 1.310 ; Button_Debouncer:deb_inc|count[13] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.552      ;
+; 1.318 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.498      ; 1.987      ;
+; 1.327 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[7]  ; clk          ; clk         ; 0.000        ; 0.070      ; 1.568      ;
+; 1.327 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[10] ; clk          ; clk         ; 0.000        ; 0.070      ; 1.568      ;
+; 1.370 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.496      ; 2.037      ;
+; 1.378 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.498      ; 2.047      ;
+; 1.386 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.496      ; 2.053      ;
+; 1.401 ; Button_Debouncer:deb_inc|count[14] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.643      ;
+; 1.406 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.496      ; 2.073      ;
+; 1.409 ; Button_Debouncer:deb_inc|count[9]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.651      ;
+; 1.415 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.071      ; 1.657      ;
+; 1.422 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.496      ; 2.089      ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
+----------------------------------------------
+; Slow 1200mV 0C Model Metastability Summary ;
+----------------------------------------------
+No synchronizer chains to report.
+
+
++------------------------------------+
+; Fast 1200mV 0C Model Setup Summary ;
++-------+--------+-------------------+
+; Clock ; Slack  ; End Point TNS     ;
++-------+--------+-------------------+
+; clk   ; -0.885 ; -24.061           ;
++-------+--------+-------------------+
+
+
++-----------------------------------+
+; Fast 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; clk   ; 0.173 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Fast 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Fast 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Fast 1200mV 0C Model Minimum Pulse Width Summary ;
++-------+--------+---------------------------------+
+; Clock ; Slack  ; End Point TNS                   ;
++-------+--------+---------------------------------+
+; clk   ; -3.000 ; -47.716                         ;
++-------+--------+---------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Setup: 'clk'                                                                                                                      ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; -0.885 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.617      ;
+; -0.884 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.616      ;
+; -0.884 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.616      ;
+; -0.878 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.610      ;
+; -0.865 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.597      ;
+; -0.864 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.596      ;
+; -0.864 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.596      ;
+; -0.858 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.590      ;
+; -0.857 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.803      ;
+; -0.856 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.802      ;
+; -0.856 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.802      ;
+; -0.853 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.799      ;
+; -0.852 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.798      ;
+; -0.852 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.798      ;
+; -0.850 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.796      ;
+; -0.846 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.792      ;
+; -0.832 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.564      ;
+; -0.827 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.559      ;
+; -0.824 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.556      ;
+; -0.812 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.544      ;
+; -0.810 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.756      ;
+; -0.809 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.755      ;
+; -0.809 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.755      ;
+; -0.807 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.539      ;
+; -0.804 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.750      ;
+; -0.804 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.255     ; 1.536      ;
+; -0.803 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.749      ;
+; -0.802 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.748      ;
+; -0.801 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.747      ;
+; -0.801 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.747      ;
+; -0.800 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.746      ;
+; -0.799 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.745      ;
+; -0.796 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.742      ;
+; -0.795 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.741      ;
+; -0.795 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.741      ;
+; -0.795 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.741      ;
+; -0.794 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.740      ;
+; -0.794 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.740      ;
+; -0.792 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.738      ;
+; -0.788 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.734      ;
+; -0.767 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.713      ;
+; -0.766 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.712      ;
+; -0.766 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.712      ;
+; -0.766 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.712      ;
+; -0.765 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.711      ;
+; -0.765 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.711      ;
+; -0.761 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.707      ;
+; -0.760 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.706      ;
+; -0.759 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.705      ;
+; -0.758 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.704      ;
+; -0.757 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.703      ;
+; -0.752 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.698      ;
+; -0.749 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.695      ;
+; -0.749 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.695      ;
+; -0.744 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.690      ;
+; -0.743 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.689      ;
+; -0.742 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.688      ;
+; -0.742 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.688      ;
+; -0.742 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.688      ;
+; -0.741 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.687      ;
+; -0.737 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.683      ;
+; -0.736 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.682      ;
+; -0.734 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.680      ;
+; -0.728 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.674      ;
+; -0.727 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.673      ;
+; -0.725 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 1.000        ; -0.042     ; 1.670      ;
+; -0.725 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 1.000        ; -0.041     ; 1.671      ;
+; -0.722 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.668      ;
+; -0.721 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.667      ;
+; -0.721 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.667      ;
+; -0.715 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.661      ;
+; -0.715 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 1.000        ; -0.256     ; 1.446      ;
+; -0.710 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.656      ;
+; -0.709 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.655      ;
+; -0.709 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.655      ;
+; -0.705 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.651      ;
+; -0.704 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.650      ;
+; -0.704 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.650      ;
+; -0.704 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.650      ;
+; -0.702 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.648      ;
+; -0.699 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.645      ;
+; -0.697 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.643      ;
+; -0.692 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[13] ; clk          ; clk         ; 1.000        ; -0.041     ; 1.638      ;
+; -0.690 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.636      ;
+; -0.685 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.631      ;
+; -0.682 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[12] ; clk          ; clk         ; 1.000        ; -0.042     ; 1.627      ;
+; -0.682 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.628      ;
+; -0.679 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 1.000        ; -0.041     ; 1.625      ;
+; -0.678 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 1.000        ; -0.050     ; 1.615      ;
+; -0.671 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 1.000        ; -0.050     ; 1.608      ;
+; -0.671 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.617      ;
+; -0.670 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 1.000        ; -0.042     ; 1.615      ;
+; -0.669 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.615      ;
+; -0.666 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 1.000        ; -0.040     ; 1.613      ;
+; -0.666 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.612      ;
+; -0.665 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 1.000        ; -0.040     ; 1.612      ;
+; -0.665 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 1.000        ; -0.040     ; 1.612      ;
+; -0.664 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.610      ;
+; -0.661 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 1.000        ; -0.041     ; 1.607      ;
+; -0.659 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 1.000        ; -0.040     ; 1.606      ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Hold: 'clk'                                                                                                                      ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.173 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.050      ; 0.307      ;
+; 0.173 ; Button_Debouncer:deb_dec|count[6]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.050      ; 0.307      ;
+; 0.173 ; Button_Debouncer:deb_dec|count[10] ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.050      ; 0.307      ;
+; 0.173 ; Button_Debouncer:deb_dec|count[11] ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.050      ; 0.307      ;
+; 0.182 ; counter[0]                         ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[1]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[2]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[3]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[4]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[5]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[7]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[8]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[9]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|count[12] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|count[13] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_state ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_inc|count[5]  ; Button_Debouncer:deb_inc|count[5]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_inc|count[1]  ; Button_Debouncer:deb_inc|count[1]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_inc|count[2]  ; Button_Debouncer:deb_inc|count[2]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_inc|count[3]  ; Button_Debouncer:deb_inc|count[3]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_inc|count[4]  ; Button_Debouncer:deb_inc|count[4]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.182 ; Button_Debouncer:deb_inc|count[6]  ; Button_Debouncer:deb_inc|count[6]  ; clk          ; clk         ; 0.000        ; 0.041      ; 0.307      ;
+; 0.183 ; Button_Debouncer:deb_inc|count[7]  ; Button_Debouncer:deb_inc|count[7]  ; clk          ; clk         ; 0.000        ; 0.040      ; 0.307      ;
+; 0.183 ; Button_Debouncer:deb_inc|count[8]  ; Button_Debouncer:deb_inc|count[8]  ; clk          ; clk         ; 0.000        ; 0.040      ; 0.307      ;
+; 0.183 ; Button_Debouncer:deb_inc|count[9]  ; Button_Debouncer:deb_inc|count[9]  ; clk          ; clk         ; 0.000        ; 0.040      ; 0.307      ;
+; 0.183 ; Button_Debouncer:deb_inc|count[10] ; Button_Debouncer:deb_inc|count[10] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.307      ;
+; 0.183 ; Button_Debouncer:deb_inc|count[11] ; Button_Debouncer:deb_inc|count[11] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.307      ;
+; 0.183 ; Button_Debouncer:deb_inc|count[12] ; Button_Debouncer:deb_inc|count[12] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.307      ;
+; 0.183 ; Button_Debouncer:deb_inc|count[13] ; Button_Debouncer:deb_inc|count[13] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.307      ;
+; 0.222 ; counter[3]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.347      ;
+; 0.302 ; Button_Debouncer:deb_inc|btn_prev  ; Button_Debouncer:deb_inc|btn_out   ; clk          ; clk         ; 0.000        ; 0.041      ; 0.427      ;
+; 0.305 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.255      ; 0.644      ;
+; 0.317 ; Button_Debouncer:deb_inc|btn_out   ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.442      ;
+; 0.318 ; counter[2]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.443      ;
+; 0.318 ; Button_Debouncer:deb_inc|btn_out   ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.443      ;
+; 0.323 ; counter[1]                         ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.448      ;
+; 0.347 ; Button_Debouncer:deb_inc|btn_out   ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.472      ;
+; 0.356 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_prev  ; clk          ; clk         ; 0.000        ; 0.051      ; 0.491      ;
+; 0.366 ; Button_Debouncer:deb_dec|btn_out   ; counter[0]                         ; clk          ; clk         ; 0.000        ; 0.043      ; 0.493      ;
+; 0.370 ; Button_Debouncer:deb_inc|btn_out   ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.495      ;
+; 0.407 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|btn_state ; clk          ; clk         ; 0.000        ; 0.041      ; 0.532      ;
+; 0.425 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.255      ; 0.764      ;
+; 0.426 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.255      ; 0.765      ;
+; 0.428 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.255      ; 0.767      ;
+; 0.453 ; Button_Debouncer:deb_dec|btn_prev  ; Button_Debouncer:deb_dec|btn_out   ; clk          ; clk         ; 0.000        ; -0.164     ; 0.373      ;
+; 0.472 ; counter[1]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.597      ;
+; 0.476 ; counter[2]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.601      ;
+; 0.480 ; counter[0]                         ; counter[1]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.605      ;
+; 0.483 ; counter[0]                         ; counter[2]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.608      ;
+; 0.488 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.255      ; 0.827      ;
+; 0.494 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.618      ;
+; 0.511 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.636      ;
+; 0.517 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[14] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.641      ;
+; 0.528 ; Button_Debouncer:deb_dec|count[11] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.050      ; 0.662      ;
+; 0.529 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.255      ; 0.868      ;
+; 0.532 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.255      ; 0.871      ;
+; 0.535 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[14] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.660      ;
+; 0.535 ; counter[1]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.660      ;
+; 0.542 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.256      ; 0.882      ;
+; 0.543 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.255      ; 0.882      ;
+; 0.546 ; counter[0]                         ; counter[3]                         ; clk          ; clk         ; 0.000        ; 0.041      ; 0.671      ;
+; 0.563 ; Button_Debouncer:deb_dec|count[15] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.688      ;
+; 0.564 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.255      ; 0.903      ;
+; 0.571 ; Button_Debouncer:deb_dec|btn_state ; Button_Debouncer:deb_dec|btn_out   ; clk          ; clk         ; 0.000        ; -0.163     ; 0.492      ;
+; 0.589 ; Button_Debouncer:deb_inc|count[14] ; Button_Debouncer:deb_inc|count[14] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.713      ;
+; 0.591 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.254      ; 0.929      ;
+; 0.607 ; Button_Debouncer:deb_inc|count[7]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.731      ;
+; 0.608 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|count[14] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.733      ;
+; 0.609 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.256      ; 0.949      ;
+; 0.609 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.255      ; 0.948      ;
+; 0.612 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.255      ; 0.951      ;
+; 0.613 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.255      ; 0.952      ;
+; 0.616 ; Button_Debouncer:deb_dec|count[0]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.255      ; 0.955      ;
+; 0.616 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.254      ; 0.954      ;
+; 0.630 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.255      ; 0.969      ;
+; 0.631 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.254      ; 0.969      ;
+; 0.637 ; Button_Debouncer:deb_dec|count[12] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.762      ;
+; 0.638 ; Button_Debouncer:deb_dec|count[14] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.763      ;
+; 0.639 ; Button_Debouncer:deb_inc|count[11] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.763      ;
+; 0.640 ; Button_Debouncer:deb_inc|count[8]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.764      ;
+; 0.640 ; Button_Debouncer:deb_dec|count[9]  ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.765      ;
+; 0.647 ; Button_Debouncer:deb_inc|count[13] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.771      ;
+; 0.650 ; Button_Debouncer:deb_dec|count[3]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.254      ; 0.988      ;
+; 0.657 ; Button_Debouncer:deb_dec|count[8]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.254      ; 0.995      ;
+; 0.659 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.254      ; 0.997      ;
+; 0.663 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|count[6]  ; clk          ; clk         ; 0.000        ; 0.255      ; 1.002      ;
+; 0.664 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.255      ; 1.003      ;
+; 0.666 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_prev  ; clk          ; clk         ; 0.000        ; 0.072      ; 0.822      ;
+; 0.666 ; Button_Debouncer:deb_inc|btn_state ; Button_Debouncer:deb_inc|btn_out   ; clk          ; clk         ; 0.000        ; 0.072      ; 0.822      ;
+; 0.675 ; Button_Debouncer:deb_dec|count[4]  ; Button_Debouncer:deb_dec|count[10] ; clk          ; clk         ; 0.000        ; 0.255      ; 1.014      ;
+; 0.678 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[7]  ; clk          ; clk         ; 0.000        ; 0.040      ; 0.802      ;
+; 0.678 ; Button_Debouncer:deb_inc|count[0]  ; Button_Debouncer:deb_inc|count[10] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.802      ;
+; 0.679 ; Button_Debouncer:deb_dec|count[7]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.254      ; 1.017      ;
+; 0.690 ; Button_Debouncer:deb_dec|count[2]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.254      ; 1.028      ;
+; 0.691 ; Button_Debouncer:deb_dec|count[1]  ; Button_Debouncer:deb_dec|btn_state ; clk          ; clk         ; 0.000        ; 0.254      ; 1.029      ;
+; 0.695 ; Button_Debouncer:deb_inc|count[14] ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.819      ;
+; 0.700 ; Button_Debouncer:deb_dec|count[13] ; Button_Debouncer:deb_dec|count[15] ; clk          ; clk         ; 0.000        ; 0.041      ; 0.825      ;
+; 0.700 ; Button_Debouncer:deb_inc|count[9]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.824      ;
+; 0.724 ; Button_Debouncer:deb_inc|count[5]  ; Button_Debouncer:deb_inc|count[15] ; clk          ; clk         ; 0.000        ; 0.040      ; 0.848      ;
+; 0.731 ; Button_Debouncer:deb_dec|count[5]  ; Button_Debouncer:deb_dec|count[11] ; clk          ; clk         ; 0.000        ; 0.254      ; 1.069      ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
+----------------------------------------------
+; Fast 1200mV 0C Model Metastability Summary ;
+----------------------------------------------
+No synchronizer chains to report.
+
+
++-------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                           ;
++------------------+---------+-------+----------+---------+---------------------+
+; Clock            ; Setup   ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+---------+-------+----------+---------+---------------------+
+; Worst-case Slack ; -2.921  ; 0.173 ; N/A      ; N/A     ; -3.000              ;
+;  clk             ; -2.921  ; 0.173 ; N/A      ; N/A     ; -3.000              ;
+; Design-wide TNS  ; -91.611 ; 0.0   ; 0.0      ; 0.0     ; -56.97              ;
+;  clk             ; -91.611 ; 0.000 ; N/A      ; N/A     ; -56.970             ;
++------------------+---------+-------+----------+---------+---------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Board Trace Model Assignments                                                                                                                                                                                                                                                                                                                                                                                    ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; Pin           ; I/O Standard ; Near Tline Length ; Near Tline L per Length ; Near Tline C per Length ; Near Series R ; Near Differential R ; Near Pull-up R ; Near Pull-down R ; Near C ; Far Tline Length ; Far Tline L per Length ; Far Tline C per Length ; Far Series R ; Far Pull-up R ; Far Pull-down R ; Far C ; Termination Voltage ; Far Differential R ; EBD File Name ; EBD Signal Name ; EBD Far-end ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; HEX0[0]       ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; HEX0[1]       ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; HEX0[2]       ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; HEX0[3]       ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; HEX0[4]       ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; HEX0[5]       ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; HEX0[6]       ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+
+
++----------------------------------------------------------------------------+
+; Input Transition Times                                                     ;
++-------------------------+--------------+-----------------+-----------------+
+; Pin                     ; I/O Standard ; 10-90 Rise Time ; 90-10 Fall Time ;
++-------------------------+--------------+-----------------+-----------------+
+; clk                     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; KEY0                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; KEY1                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; KEY2                    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_ASDO_DATA1~     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_FLASH_nCE_nCSO~ ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_DATA0~          ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
++-------------------------+--------------+-----------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Slow 1200mv 0c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; HEX0[0]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.07e-09 V                   ; 2.37 V              ; -0.00994 V          ; 0.186 V                              ; 0.028 V                              ; 4.98e-10 s                  ; 4.96e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.07e-09 V                  ; 2.37 V             ; -0.00994 V         ; 0.186 V                             ; 0.028 V                             ; 4.98e-10 s                 ; 4.96e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[1]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.07e-09 V                   ; 2.38 V              ; -0.0144 V           ; 0.227 V                              ; 0.024 V                              ; 3.14e-10 s                  ; 3.39e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.07e-09 V                  ; 2.38 V             ; -0.0144 V          ; 0.227 V                             ; 0.024 V                             ; 3.14e-10 s                 ; 3.39e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[2]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.07e-09 V                   ; 2.37 V              ; -0.00994 V          ; 0.186 V                              ; 0.028 V                              ; 4.98e-10 s                  ; 4.96e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.07e-09 V                  ; 2.37 V             ; -0.00994 V         ; 0.186 V                             ; 0.028 V                             ; 4.98e-10 s                 ; 4.96e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[3]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.07e-09 V                   ; 2.37 V              ; -0.00994 V          ; 0.186 V                              ; 0.028 V                              ; 4.98e-10 s                  ; 4.96e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.07e-09 V                  ; 2.37 V             ; -0.00994 V         ; 0.186 V                             ; 0.028 V                             ; 4.98e-10 s                 ; 4.96e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[4]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.07e-09 V                   ; 2.37 V              ; -0.00994 V          ; 0.186 V                              ; 0.028 V                              ; 4.98e-10 s                  ; 4.96e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.07e-09 V                  ; 2.37 V             ; -0.00994 V         ; 0.186 V                             ; 0.028 V                             ; 4.98e-10 s                 ; 4.96e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[5]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.07e-09 V                   ; 2.37 V              ; -0.00994 V          ; 0.186 V                              ; 0.028 V                              ; 4.98e-10 s                  ; 4.96e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.07e-09 V                  ; 2.37 V             ; -0.00994 V         ; 0.186 V                             ; 0.028 V                             ; 4.98e-10 s                 ; 4.96e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[6]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.07e-09 V                   ; 2.37 V              ; -0.00994 V          ; 0.186 V                              ; 0.028 V                              ; 4.98e-10 s                  ; 4.96e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.07e-09 V                  ; 2.37 V             ; -0.00994 V         ; 0.186 V                             ; 0.028 V                             ; 4.98e-10 s                 ; 4.96e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 2.67e-09 V                   ; 2.38 V              ; -0.0485 V           ; 0.167 V                              ; 0.096 V                              ; 2.95e-10 s                  ; 2.73e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 2.67e-09 V                  ; 2.38 V             ; -0.0485 V          ; 0.167 V                             ; 0.096 V                             ; 2.95e-10 s                 ; 2.73e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.18e-09 V                   ; 2.38 V              ; -0.00483 V          ; 0.152 V                              ; 0.012 V                              ; 4.81e-10 s                  ; 6.29e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.18e-09 V                  ; 2.38 V             ; -0.00483 V         ; 0.152 V                             ; 0.012 V                             ; 4.81e-10 s                 ; 6.29e-10 s                 ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Slow 1200mv 85c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; HEX0[0]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.67e-07 V                   ; 2.35 V              ; -0.00942 V          ; 0.116 V                              ; 0.033 V                              ; 6.66e-10 s                  ; 6.27e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.67e-07 V                  ; 2.35 V             ; -0.00942 V         ; 0.116 V                             ; 0.033 V                             ; 6.66e-10 s                 ; 6.27e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[1]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.67e-07 V                   ; 2.36 V              ; -0.00552 V          ; 0.11 V                               ; 0.007 V                              ; 4.54e-10 s                  ; 4.35e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.67e-07 V                  ; 2.36 V             ; -0.00552 V         ; 0.11 V                              ; 0.007 V                             ; 4.54e-10 s                 ; 4.35e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[2]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.67e-07 V                   ; 2.35 V              ; -0.00942 V          ; 0.116 V                              ; 0.033 V                              ; 6.66e-10 s                  ; 6.27e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.67e-07 V                  ; 2.35 V             ; -0.00942 V         ; 0.116 V                             ; 0.033 V                             ; 6.66e-10 s                 ; 6.27e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[3]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.67e-07 V                   ; 2.35 V              ; -0.00942 V          ; 0.116 V                              ; 0.033 V                              ; 6.66e-10 s                  ; 6.27e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.67e-07 V                  ; 2.35 V             ; -0.00942 V         ; 0.116 V                             ; 0.033 V                             ; 6.66e-10 s                 ; 6.27e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[4]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.67e-07 V                   ; 2.35 V              ; -0.00942 V          ; 0.116 V                              ; 0.033 V                              ; 6.66e-10 s                  ; 6.27e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.67e-07 V                  ; 2.35 V             ; -0.00942 V         ; 0.116 V                             ; 0.033 V                             ; 6.66e-10 s                 ; 6.27e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[5]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.67e-07 V                   ; 2.35 V              ; -0.00942 V          ; 0.116 V                              ; 0.033 V                              ; 6.66e-10 s                  ; 6.27e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.67e-07 V                  ; 2.35 V             ; -0.00942 V         ; 0.116 V                             ; 0.033 V                             ; 6.66e-10 s                 ; 6.27e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[6]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.67e-07 V                   ; 2.35 V              ; -0.00942 V          ; 0.116 V                              ; 0.033 V                              ; 6.66e-10 s                  ; 6.27e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.67e-07 V                  ; 2.35 V             ; -0.00942 V         ; 0.116 V                             ; 0.033 V                             ; 6.66e-10 s                 ; 6.27e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 3.75e-07 V                   ; 2.35 V              ; -0.0109 V           ; 0.084 V                              ; 0.027 V                              ; 4.31e-10 s                  ; 3.61e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 3.75e-07 V                  ; 2.35 V             ; -0.0109 V          ; 0.084 V                             ; 0.027 V                             ; 4.31e-10 s                 ; 3.61e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 6.15e-07 V                   ; 2.35 V              ; -0.00712 V          ; 0.093 V                              ; 0.02 V                               ; 6.21e-10 s                  ; 7.9e-10 s                   ; Yes                        ; Yes                        ; 2.32 V                      ; 6.15e-07 V                  ; 2.35 V             ; -0.00712 V         ; 0.093 V                             ; 0.02 V                              ; 6.21e-10 s                 ; 7.9e-10 s                  ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Fast 1200mv 0c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; HEX0[0]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.74e-08 V                   ; 2.71 V              ; -0.0317 V           ; 0.148 V                              ; 0.064 V                              ; 4.51e-10 s                  ; 4.15e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.74e-08 V                  ; 2.71 V             ; -0.0317 V          ; 0.148 V                             ; 0.064 V                             ; 4.51e-10 s                 ; 4.15e-10 s                 ; No                        ; Yes                       ;
+; HEX0[1]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.74e-08 V                   ; 2.73 V              ; -0.0384 V           ; 0.169 V                              ; 0.089 V                              ; 2.7e-10 s                   ; 2.62e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 2.74e-08 V                  ; 2.73 V             ; -0.0384 V          ; 0.169 V                             ; 0.089 V                             ; 2.7e-10 s                  ; 2.62e-10 s                 ; Yes                       ; Yes                       ;
+; HEX0[2]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.74e-08 V                   ; 2.71 V              ; -0.0317 V           ; 0.148 V                              ; 0.064 V                              ; 4.51e-10 s                  ; 4.15e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.74e-08 V                  ; 2.71 V             ; -0.0317 V          ; 0.148 V                             ; 0.064 V                             ; 4.51e-10 s                 ; 4.15e-10 s                 ; No                        ; Yes                       ;
+; HEX0[3]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.74e-08 V                   ; 2.71 V              ; -0.0317 V           ; 0.148 V                              ; 0.064 V                              ; 4.51e-10 s                  ; 4.15e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.74e-08 V                  ; 2.71 V             ; -0.0317 V          ; 0.148 V                             ; 0.064 V                             ; 4.51e-10 s                 ; 4.15e-10 s                 ; No                        ; Yes                       ;
+; HEX0[4]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.74e-08 V                   ; 2.71 V              ; -0.0317 V           ; 0.148 V                              ; 0.064 V                              ; 4.51e-10 s                  ; 4.15e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.74e-08 V                  ; 2.71 V             ; -0.0317 V          ; 0.148 V                             ; 0.064 V                             ; 4.51e-10 s                 ; 4.15e-10 s                 ; No                        ; Yes                       ;
+; HEX0[5]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.74e-08 V                   ; 2.71 V              ; -0.0317 V           ; 0.148 V                              ; 0.064 V                              ; 4.51e-10 s                  ; 4.15e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.74e-08 V                  ; 2.71 V             ; -0.0317 V          ; 0.148 V                             ; 0.064 V                             ; 4.51e-10 s                 ; 4.15e-10 s                 ; No                        ; Yes                       ;
+; HEX0[6]       ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.74e-08 V                   ; 2.71 V              ; -0.0317 V           ; 0.148 V                              ; 0.064 V                              ; 4.51e-10 s                  ; 4.15e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.74e-08 V                  ; 2.71 V             ; -0.0317 V          ; 0.148 V                             ; 0.064 V                             ; 4.51e-10 s                 ; 4.15e-10 s                 ; No                        ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.22e-08 V                   ; 2.74 V              ; -0.06 V             ; 0.158 V                              ; 0.08 V                               ; 2.68e-10 s                  ; 2.19e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 2.22e-08 V                  ; 2.74 V             ; -0.06 V            ; 0.158 V                             ; 0.08 V                              ; 2.68e-10 s                 ; 2.19e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.54e-08 V                   ; 2.7 V               ; -0.00943 V          ; 0.276 V                              ; 0.035 V                              ; 3.19e-10 s                  ; 4.99e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 3.54e-08 V                  ; 2.7 V              ; -0.00943 V         ; 0.276 V                             ; 0.035 V                             ; 3.19e-10 s                 ; 4.99e-10 s                 ; No                        ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; clk        ; clk      ; 1322     ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; clk        ; clk      ; 1322     ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No non-DPA dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths Summary                    ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 3     ; 3    ;
+; Unconstrained Input Port Paths  ; 36    ; 36   ;
+; Unconstrained Output Ports      ; 7     ; 7    ;
+; Unconstrained Output Port Paths ; 28    ; 28   ;
++---------------------------------+-------+------+
+
+
++-------------------------------------+
+; Clock Status Summary                ;
++--------+-------+------+-------------+
+; Target ; Clock ; Type ; Status      ;
++--------+-------+------+-------------+
+; clk    ; clk   ; Base ; Constrained ;
++--------+-------+------+-------------+
+
+
++---------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                         ;
++------------+--------------------------------------------------------------------------------------+
+; Input Port ; Comment                                                                              ;
++------------+--------------------------------------------------------------------------------------+
+; KEY0       ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; KEY1       ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; KEY2       ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++------------+--------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                          ;
++-------------+---------------------------------------------------------------------------------------+
+; Output Port ; Comment                                                                               ;
++-------------+---------------------------------------------------------------------------------------+
+; HEX0[0]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[1]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[2]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[3]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[4]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[5]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[6]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------+---------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                         ;
++------------+--------------------------------------------------------------------------------------+
+; Input Port ; Comment                                                                              ;
++------------+--------------------------------------------------------------------------------------+
+; KEY0       ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; KEY1       ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; KEY2       ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++------------+--------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                          ;
++-------------+---------------------------------------------------------------------------------------+
+; Output Port ; Comment                                                                               ;
++-------------+---------------------------------------------------------------------------------------+
+; HEX0[0]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[1]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[2]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[3]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[4]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[5]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; HEX0[6]     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------+---------------------------------------------------------------------------------------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+    Info: Processing started: Thu Nov  5 13:53:07 2026
+Info: Command: quartus_sta task_fpga_1 -c task_fpga_1
+Info: qsta_default_script.tcl version: #1
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 4 of the 4 processors detected
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'task_fpga_1.sdc'. A Synopsys Design Constraints File is required by the Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name clk clk
+Info (332143): No user constrained clock uncertainty found in the design. Calling "derive_clock_uncertainty"
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -2.921
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -2.921             -91.611 clk 
+Info (332146): Worst-case hold slack is 0.384
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.384               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -3.000
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -3.000             -56.970 clk 
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -2.568
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -2.568             -79.461 clk 
+Info (332146): Worst-case hold slack is 0.337
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.337               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -3.000
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -3.000             -56.970 clk 
+Info: Analyzing Fast 1200mV 0C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -0.885
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -0.885             -24.061 clk 
+Info (332146): Worst-case hold slack is 0.173
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.173               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -3.000
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -3.000             -47.716 clk 
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 537 megabytes
+    Info: Processing ended: Thu Nov  5 13:53:09 2026
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:01
+
+
