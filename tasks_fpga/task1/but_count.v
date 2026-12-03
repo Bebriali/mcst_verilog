@@ -39,7 +39,7 @@ module but_count (
         end
     end
 
-    HEX_Decoder hex_inst (
+    HEX_Decoder hex_num (
         .bin(counter),
         .hex(HEX0)
     );
